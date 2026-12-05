@@ -1,7 +1,7 @@
 import hashlib
 from config import IMAGE, FTK_MD5, RESULTS, log
 
-log("STEP 1: Verify the image")
+log("STEP 2: Verify the image")
 
 if not IMAGE.is_file():
     log(f"ERROR: image not found: {IMAGE}")
@@ -26,7 +26,9 @@ log(f"Image: {IMAGE} ({size} bytes)")
 log(f"MD5:    {md5_hex}")
 log(f"SHA256: {sha256_hex}")
 
-if md5_hex == FTK_MD5:
+if not FTK_MD5:
+    log("WARNING: FTK_MD5 not set, cannot compare with FTK Imager. Export it and rerun.")
+elif md5_hex == FTK_MD5:
     log("RESULT: MD5 matches FTK Imager. Image is intact.")
 else:
     log("RESULT: MD5 does NOT match FTK Imager. Do not use this image.")
