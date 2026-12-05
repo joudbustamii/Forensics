@@ -1,0 +1,132 @@
+[2026-12-06 00:02:59] STEP 1: Build the obstacle disk on D:
+[2026-12-06 00:03:31] All files written (G3 interleaved)
+[2026-12-06 00:03:31] G2_mft_reused deleted: aes_worksheet.pdf
+[2026-12-06 00:03:31] G2_mft_reused deleted: black_cat.png
+[2026-12-06 00:03:31] 40 tiny notes created to take over the freed MFT records
+[2026-12-06 00:03:31] G5_wiped content overwritten: hill_cipher_worksheet.pdf
+[2026-12-06 00:03:31] G1_control deleted: feistel_network.pdf
+[2026-12-06 00:03:31] G1_control deleted: hill_cipher_slide.jpg
+[2026-12-06 00:03:31] G3_fragmented deleted: psut_campus.png
+[2026-12-06 00:03:31] G3_fragmented deleted: vernam_cipher.pdf
+[2026-12-06 00:03:31] G4_no_signature deleted: case_notes.txt
+[2026-12-06 00:03:31] G5_wiped deleted: hill_cipher_worksheet.pdf
+[2026-12-06 00:03:31] Ground truth saved: /home/admin/forensics/results/exp_obstacles_t1/ground_truth.csv
+[2026-12-06 00:03:31] Done. USB unmounted. Eject it in Windows, then image it with FTK Imager.
+[2026-12-06 00:31:43] STEP 2: Verify the image
+[2026-12-06 00:34:03] Image: /mnt/c/disk_images/exp_obstacles_t1.001 (15728640000 bytes)
+[2026-12-06 00:34:03] MD5:    257189f968d7bc197920a6648970d9a5
+[2026-12-06 00:34:03] SHA256: 11e0384943deb9497154075981af14fbd73201b7e3116a2488813573618b0124
+[2026-12-06 00:34:03] RESULT: MD5 matches FTK Imager. Image is intact.
+[2026-12-06 00:37:28] STEP 3: Verify the obstacles on the image
+[2026-12-06 00:37:28] G1_control       feistel_network.pdf: deleted record present -> OK
+[2026-12-06 00:37:28] G1_control       hill_cipher_slide.jpg: deleted record present -> OK
+[2026-12-06 00:37:28] G2_mft_reused    aes_worksheet.pdf: record reused -> OK
+[2026-12-06 00:37:28] G2_mft_reused    black_cat.png: record reused -> OK
+[2026-12-06 00:37:28] G3_fragmented    psut_campus.png: 5 fragments -> OK
+[2026-12-06 00:37:28] G3_fragmented    vernam_cipher.pdf: 4 fragments -> OK
+[2026-12-06 00:37:28] G4_no_signature  case_notes.txt: deleted record present -> OK
+[2026-12-06 00:37:28] G5_wiped         hill_cipher_worksheet.pdf: content overwritten -> OK
+[2026-12-06 00:37:28] All obstacles confirmed.
+[2026-12-06 00:37:38] STEP 3: Verify the obstacles on the image
+[2026-12-06 00:37:38] G1_control       feistel_network.pdf: deleted record present -> OK
+[2026-12-06 00:37:38] G1_control       hill_cipher_slide.jpg: deleted record present -> OK
+[2026-12-06 00:37:38] G2_mft_reused    aes_worksheet.pdf: record reused -> OK
+[2026-12-06 00:37:38] G2_mft_reused    black_cat.png: record reused -> OK
+[2026-12-06 00:37:38] G3_fragmented    psut_campus.png: 5 fragments -> OK
+[2026-12-06 00:37:38] G3_fragmented    vernam_cipher.pdf: 4 fragments -> OK
+[2026-12-06 00:37:38] G4_no_signature  case_notes.txt: deleted record present -> OK
+[2026-12-06 00:37:38] G5_wiped         hill_cipher_worksheet.pdf: content overwritten -> OK
+[2026-12-06 00:37:38] All obstacles confirmed.
+[2026-12-06 00:38:12] STEP 4: List deleted files
+[2026-12-06 00:38:12] Deleted files found: 6
+[2026-12-06 00:38:12]   feistel_network.pdf | inode 42
+[2026-12-06 00:38:12]   hill_cipher_slide.jpg | inode 43
+[2026-12-06 00:38:12]   case_notes.txt | inode 46
+[2026-12-06 00:38:12]   hill_cipher_worksheet.pdf | inode 47
+[2026-12-06 00:38:12]   psut_campus.png | inode 48
+[2026-12-06 00:38:12]   vernam_cipher.pdf | inode 49
+[2026-12-06 00:38:12] G1_control       feistel_network.pdf: FOUND
+[2026-12-06 00:38:12] G1_control       hill_cipher_slide.jpg: FOUND
+[2026-12-06 00:38:12] G2_mft_reused    aes_worksheet.pdf: NOT found
+[2026-12-06 00:38:12] G2_mft_reused    black_cat.png: NOT found
+[2026-12-06 00:38:12] G3_fragmented    psut_campus.png: FOUND
+[2026-12-06 00:38:12] G3_fragmented    vernam_cipher.pdf: FOUND
+[2026-12-06 00:38:12] G4_no_signature  case_notes.txt: FOUND
+[2026-12-06 00:38:12] G5_wiped         hill_cipher_worksheet.pdf: FOUND
+[2026-12-06 00:38:12] STEP 5: Metadata recovery with PyTSK3
+[2026-12-06 00:38:12] feistel_network.pdf | inode 42 | 56032 bytes | EXACT MATCH
+[2026-12-06 00:38:12] hill_cipher_slide.jpg | inode 43 | 68851 bytes | EXACT MATCH
+[2026-12-06 00:38:12] case_notes.txt | inode 46 | 14100 bytes | not in manifest
+[2026-12-06 00:38:12] hill_cipher_worksheet.pdf | inode 47 | 150686 bytes | DIFFERENT (damaged or overwritten)
+[2026-12-06 00:38:12] psut_campus.png | inode 48 | 721598 bytes | EXACT MATCH
+[2026-12-06 00:38:12] vernam_cipher.pdf | inode 49 | 172829 bytes | EXACT MATCH
+[2026-12-06 00:56:14] STEP 5: Metadata recovery with PyTSK3
+[2026-12-06 00:56:14] feistel_network.pdf | inode 42 | 56032 bytes | EXACT MATCH
+[2026-12-06 00:56:14] hill_cipher_slide.jpg | inode 43 | 68851 bytes | EXACT MATCH
+[2026-12-06 00:56:14] case_notes.txt | inode 46 | 14100 bytes | EXACT MATCH
+[2026-12-06 00:56:14] hill_cipher_worksheet.pdf | inode 47 | 150686 bytes | DIFFERENT (damaged or overwritten)
+[2026-12-06 00:56:14] psut_campus.png | inode 48 | 721598 bytes | EXACT MATCH
+[2026-12-06 00:56:14] vernam_cipher.pdf | inode 49 | 172829 bytes | EXACT MATCH
+[2026-12-06 00:56:42] STEP 6: File carving with PhotoRec
+[2026-12-06 01:02:49] Carved files saved in /home/admin/forensics/results/exp_obstacles_t1/photorec_carved
+[2026-12-06 01:05:48] STEP 7: Compare carved files with the manifest
+[2026-12-06 01:05:48] f0035968.jpg -> EXACT MATCH with train_freight_sunset.jpg
+[2026-12-06 01:05:48] f0037888.pdf -> EXACT MATCH with caesar_cipher_notes.pdf
+[2026-12-06 01:05:48] f0038272.png -> EXACT MATCH with encryption_diagram.png
+[2026-12-06 01:05:48] f0038432.pdf -> EXACT MATCH with feistel_network.pdf
+[2026-12-06 01:05:48] f0038544.jpg -> EXACT MATCH with hill_cipher_slide.jpg
+[2026-12-06 01:05:48] f0038688.pdf -> EXACT MATCH with aes_worksheet.pdf
+[2026-12-06 01:05:48] f0039232.png -> EXACT MATCH with black_cat.png
+[2026-12-06 01:05:48] f0040064_Decryption.pdf -> no match | 418589 bytes
+[2026-12-06 01:05:48] t0035968.jpg -> no match | 8553 bytes
+[2026-12-06 01:05:48] G1_control       feistel_network.pdf: carved as f0038432.pdf
+[2026-12-06 01:05:48] G1_control       hill_cipher_slide.jpg: carved as f0038544.jpg
+[2026-12-06 01:05:48] G2_mft_reused    aes_worksheet.pdf: carved as f0038688.pdf
+[2026-12-06 01:05:48] G2_mft_reused    black_cat.png: carved as f0039232.png
+[2026-12-06 01:05:48] G3_fragmented    psut_campus.png: NOT recovered by carving
+[2026-12-06 01:05:48] G3_fragmented    vernam_cipher.pdf: NOT recovered by carving
+[2026-12-06 01:05:48] G4_no_signature  case_notes.txt: NOT recovered by carving
+[2026-12-06 01:05:48] G5_wiped         hill_cipher_worksheet.pdf: NOT recovered by carving
+[2026-12-06 01:08:12] STEP 8: Hybrid recovery
+[2026-12-06 01:08:12] Metadata entries read: 6
+[2026-12-06 01:12:38] Carved candidates (free space): 5
+[2026-12-06 01:12:38] Saved feistel_network.pdf <- metadata
+[2026-12-06 01:12:38] Saved hill_cipher_slide.jpg <- metadata
+[2026-12-06 01:12:38] Saved case_notes.txt <- metadata
+[2026-12-06 01:12:38] hill_cipher_worksheet.pdf: no valid copy from either method
+[2026-12-06 01:12:38] Saved psut_campus.png <- metadata
+[2026-12-06 01:12:38] Saved vernam_cipher.pdf <- metadata
+[2026-12-06 01:12:39] Saved f0038624.pdf <- carving only (record lost)
+[2026-12-06 01:12:39] Saved f0039168.png <- carving only (record lost)
+[2026-12-06 01:12:39] Dropped f0040000_Decryption.pdf: failed validation
+[2026-12-06 01:12:39] Hybrid recovery completed: 7 validated files in /home/admin/forensics/results/exp_obstacles_t1/hybrid_recovered
+[2026-12-06 01:15:23] STEP 8: Hybrid recovery
+[2026-12-06 01:15:23] Metadata entries read: 6
+[2026-12-06 01:15:23] Carved candidates (free space): 5
+[2026-12-06 01:15:23] Saved feistel_network.pdf <- metadata
+[2026-12-06 01:15:23] Saved hill_cipher_slide.jpg <- metadata
+[2026-12-06 01:15:23] Saved case_notes.txt <- metadata
+[2026-12-06 01:15:23] hill_cipher_worksheet.pdf: no valid copy from either method
+[2026-12-06 01:15:23] Saved psut_campus.png <- metadata
+[2026-12-06 01:15:23] Saved vernam_cipher.pdf <- metadata
+[2026-12-06 01:15:23] Saved f0038624.pdf <- carving only (record lost)
+[2026-12-06 01:15:23] Saved f0039168.png <- carving only (record lost)
+[2026-12-06 01:15:23] Dropped f0040000_Decryption.pdf: failed validation
+[2026-12-06 01:15:23] Hybrid recovery completed: 7 validated files in /home/admin/forensics/results/exp_obstacles_t1/hybrid_recovered
+[2026-12-06 01:17:49] STEP 9: Results table
+[2026-12-06 01:17:49] 
+Method                                     Metadata  Carving  Hybrid
+Group           File                                                
+G1_control      feistel_network.pdf            True     True    True
+                hill_cipher_slide.jpg          True     True    True
+G2_mft_reused   aes_worksheet.pdf             False     True    True
+                black_cat.png                 False     True    True
+G3_fragmented   psut_campus.png                True    False    True
+                vernam_cipher.pdf              True    False    True
+G4_no_signature case_notes.txt                 True    False    True
+G5_wiped        hill_cipher_worksheet.pdf     False    False   False
+[2026-12-06 01:17:49] 
+  Method Recall Named  Outputs  Junk  Precision
+Metadata    5/8   5/8        6     1       0.83
+ Carving    4/8   0/8       10     3       0.70
+  Hybrid    7/8   5/8        7     0       1.00

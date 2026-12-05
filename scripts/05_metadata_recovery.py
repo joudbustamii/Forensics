@@ -3,7 +3,7 @@
 # It does not validate anything: whatever the record points to is saved.
 import hashlib
 import pytsk3
-from config import IMAGE, MANIFEST, PART_OFFSET, RESULTS, find_deleted, log
+from config import IMAGE, PART_OFFSET, RESULTS, find_deleted, load_ground_truth, log
 
 log("STEP 5: Metadata recovery with PyTSK3")
 
@@ -11,11 +11,8 @@ OUT = RESULTS / "python_recovered"
 OUT.mkdir(exist_ok=True)
 fs = pytsk3.FS_Info(pytsk3.Img_Info(str(IMAGE)), offset=PART_OFFSET * 512)
 
-# Hashes of the original files
-original = {}
-for line in MANIFEST.read_text().splitlines():
-    hash_value, name = line.split(maxsplit=1)
-    original[name.lstrip("*").strip()] = hash_value
+# Hashes of the original files, from this trial's ground truth
+original = {row["file"]: row["sha256"] for row in load_ground_truth()}
 
 for inode, attr_type, attr_id, name in find_deleted():
     file = fs.open_meta(inode=inode)
@@ -28,7 +25,7 @@ for inode, attr_type, attr_id, name in find_deleted():
     (OUT / name).write_bytes(data)
     sha = hashlib.sha256(data).hexdigest()
     if name not in original:
-        status = "not in manifest"
+        status = "not in ground truth"
     elif sha == original[name]:
         status = "EXACT MATCH"
     else:

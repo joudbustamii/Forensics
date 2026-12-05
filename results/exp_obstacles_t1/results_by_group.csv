@@ -1,0 +1,9 @@
+Group,File,Metadata,Carving,Hybrid
+G1_control,feistel_network.pdf,True,True,True
+G1_control,hill_cipher_slide.jpg,True,True,True
+G2_mft_reused,aes_worksheet.pdf,False,True,True
+G2_mft_reused,black_cat.png,False,True,True
+G3_fragmented,psut_campus.png,True,False,True
+G3_fragmented,vernam_cipher.pdf,True,False,True
+G4_no_signature,case_notes.txt,True,False,True
+G5_wiped,hill_cipher_worksheet.pdf,False,False,False

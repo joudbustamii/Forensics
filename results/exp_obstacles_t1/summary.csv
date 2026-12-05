@@ -1,0 +1,4 @@
+Method,Recall,Named,Outputs,Junk,Precision
+Metadata,5/8,5/8,6,1,0.83
+Carving,4/8,0/8,10,3,0.7
+Hybrid,7/8,5/8,7,0,1.0
