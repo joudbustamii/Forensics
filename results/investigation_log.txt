@@ -1,0 +1,338 @@
+[2026-12-04 23:34:23] STEP 1: Verify the image
+[2026-12-04 23:36:20] Image: /mnt/c/disk_images/usb_image.001 (15728640000 bytes)
+[2026-12-04 23:36:20] MD5:    d79cacbd3aae4d73fa8e5006fe7e39bc
+[2026-12-04 23:36:20] SHA256: f68b31a07ef031b89447eff2f888f0d88dde092f4b09644331be69adc808d5ad
+[2026-12-04 23:36:20] RESULT: MD5 matches FTK Imager. Image is intact.
+[2026-12-04 23:44:43] STEP 2: Find the partition and list deleted files
+[2026-12-04 23:44:43] Partition 0: Primary Table (#0) | start sector 0 | length 1
+[2026-12-04 23:44:43] Partition 1: Unallocated | start sector 0 | length 64
+[2026-12-04 23:44:43] Partition 2: NTFS / exFAT (0x07) | start sector 64 | length 30719936
+[2026-12-04 23:44:43]   -> file system found here (offset 32768 bytes)
+[2026-12-04 23:44:43] Deleted files found: 0
+[2026-12-04 23:44:43] Files on your deleted list: 4
+[2026-12-04 23:44:43]   dog-png-32.jpg: NOT found in metadata
+[2026-12-04 23:44:43]   Feistel network.pdf: NOT found in metadata
+[2026-12-04 23:44:43]   hill-cipher-1.jpg: NOT found in metadata
+[2026-12-04 23:44:43]   Worksheet 2.pdf: NOT found in metadata
+[2026-12-04 23:44:43] Saved: results/deleted_found.csv
+[2026-12-04 23:49:19] STEP 2: List deleted files
+[2026-12-04 23:49:19] Entries checked: 38 | Deleted files found: 0
+[2026-12-04 23:49:19] dog-png-32.jpg: NOT found
+[2026-12-04 23:49:19] Feistel network.pdf: NOT found
+[2026-12-04 23:49:19] hill-cipher-1.jpg: NOT found
+[2026-12-04 23:49:19] Worksheet 2.pdf: NOT found
+[2026-12-04 23:57:20] STEP 2: List deleted files
+[2026-12-04 23:57:20]   /$AttrDef | deleted=False
+[2026-12-04 23:57:20]   /$BadClus | deleted=False
+[2026-12-04 23:57:20]   /$Bitmap | deleted=False
+[2026-12-04 23:57:20]   /$Boot | deleted=False
+[2026-12-04 23:57:20]   /$Extend | deleted=False
+[2026-12-04 23:57:20]   /$Extend/$Deleted | deleted=False
+[2026-12-04 23:57:20]   /$Extend/$ObjId | deleted=False
+[2026-12-04 23:57:20]   /$Extend/$Quota | deleted=False
+[2026-12-04 23:57:20]   /$Extend/$Reparse | deleted=False
+[2026-12-04 23:57:20]   /$Extend/$RmMetadata | deleted=False
+[2026-12-04 23:57:20]   /$Extend/$RmMetadata/$Repair | deleted=False
+[2026-12-04 23:57:20]   /$Extend/$RmMetadata/$Txf | deleted=False
+[2026-12-04 23:57:20]   /$Extend/$RmMetadata/$TxfLog | deleted=False
+[2026-12-04 23:57:20]   /$Extend/$RmMetadata/$TxfLog/$Tops | deleted=False
+[2026-12-04 23:57:20]   /$Extend/$RmMetadata/$TxfLog/$TxfLog.blf | deleted=False
+[2026-12-04 23:57:20]   /$Extend/$RmMetadata/$TxfLog/$TxfLogContainer00000000000000000001 | deleted=False
+[2026-12-04 23:57:20]   /$Extend/$RmMetadata/$TxfLog/$TxfLogContainer00000000000000000002 | deleted=False
+[2026-12-04 23:57:20]   /$LogFile | deleted=False
+[2026-12-04 23:57:20]   /$MFT | deleted=False
+[2026-12-04 23:57:20]   /$MFTMirr | deleted=False
+[2026-12-04 23:57:20]   /$Secure | deleted=False
+[2026-12-04 23:57:20]   /$UpCase | deleted=False
+[2026-12-04 23:57:20]   /$Volume | deleted=False
+[2026-12-04 23:57:20]   /439978.jpg | deleted=False
+[2026-12-04 23:57:20]   /AES worksheet.pdf | deleted=False
+[2026-12-04 23:57:20]   /c839f83ff8ce9281565ace91f8853ea9.jpg | deleted=False
+[2026-12-04 23:57:20]   /Caesar Cipher (1).pdf | deleted=False
+[2026-12-04 23:57:20]   /cat_PNG115401.png | deleted=False
+[2026-12-04 23:57:20]   /ciphertext-with-caesar-cipher-1024x589.png | deleted=False
+[2026-12-04 23:57:20]   /dc0cc0d61133400277c47d039d8d69e1.png | deleted=False
+[2026-12-04 23:57:20]   /png-transparent-history-of-cryptography-encryption-cipher-code-fille-wood-code-substitution-cipher.png | deleted=False
+[2026-12-04 23:57:20]   /student-life-555x360.png | deleted=False
+[2026-12-04 23:57:20]   /System Volume Information | deleted=False
+[2026-12-04 23:57:20]   /System Volume Information/IndexerVolumeGuid | deleted=False
+[2026-12-04 23:57:20]   /System Volume Information/WPSettings.dat | deleted=False
+[2026-12-04 23:57:20]   /The Vernam Cipher.pdf | deleted=False
+[2026-12-04 23:57:20]   /vernam-cipher-example-l.jpg | deleted=False
+[2026-12-04 23:57:20]   /$OrphanFiles | deleted=False
+[2026-12-04 23:57:20] Entries checked: 38 | Deleted files found: 0
+[2026-12-04 23:57:20] dog-png-32.jpg: NOT found
+[2026-12-04 23:57:20] Feistel network.pdf: NOT found
+[2026-12-04 23:57:20] hill-cipher-l.jpg: NOT found
+[2026-12-04 23:57:20] Worksheet 2.pdf: NOT found
+[2026-12-04 23:59:09] STEP 2: List deleted files
+[2026-12-04 23:59:09]   /$AttrDef | deleted=False
+[2026-12-04 23:59:09]   /$BadClus | deleted=False
+[2026-12-04 23:59:09]   /$Bitmap | deleted=False
+[2026-12-04 23:59:09]   /$Boot | deleted=False
+[2026-12-04 23:59:09]   /$Extend | deleted=False
+[2026-12-04 23:59:09]   /$Extend/$Deleted | deleted=False
+[2026-12-04 23:59:09]   /$Extend/$ObjId | deleted=False
+[2026-12-04 23:59:09]   /$Extend/$Quota | deleted=False
+[2026-12-04 23:59:09]   /$Extend/$Reparse | deleted=False
+[2026-12-04 23:59:09]   /$Extend/$RmMetadata | deleted=False
+[2026-12-04 23:59:09]   /$Extend/$RmMetadata/$Repair | deleted=False
+[2026-12-04 23:59:09]   /$Extend/$RmMetadata/$Txf | deleted=False
+[2026-12-04 23:59:09]   /$Extend/$RmMetadata/$TxfLog | deleted=False
+[2026-12-04 23:59:09]   /$Extend/$RmMetadata/$TxfLog/$Tops | deleted=False
+[2026-12-04 23:59:09]   /$Extend/$RmMetadata/$TxfLog/$TxfLog.blf | deleted=False
+[2026-12-04 23:59:09]   /$Extend/$RmMetadata/$TxfLog/$TxfLogContainer00000000000000000001 | deleted=False
+[2026-12-04 23:59:09]   /$Extend/$RmMetadata/$TxfLog/$TxfLogContainer00000000000000000002 | deleted=False
+[2026-12-04 23:59:09]   /$LogFile | deleted=False
+[2026-12-04 23:59:09]   /$MFT | deleted=False
+[2026-12-04 23:59:09]   /$MFTMirr | deleted=False
+[2026-12-04 23:59:09]   /$Secure | deleted=False
+[2026-12-04 23:59:09]   /$UpCase | deleted=False
+[2026-12-04 23:59:09]   /$Volume | deleted=False
+[2026-12-04 23:59:09]   /439978.jpg | deleted=False
+[2026-12-04 23:59:09]   /AES worksheet.pdf | deleted=False
+[2026-12-04 23:59:09]   /c839f83ff8ce9281565ace91f8853ea9.jpg | deleted=False
+[2026-12-04 23:59:09]   /Caesar Cipher (1).pdf | deleted=False
+[2026-12-04 23:59:09]   /cat_PNG115401.png | deleted=False
+[2026-12-04 23:59:09]   /ciphertext-with-caesar-cipher-1024x589.png | deleted=False
+[2026-12-04 23:59:09]   /dc0cc0d61133400277c47d039d8d69e1.png | deleted=False
+[2026-12-04 23:59:09]   /png-transparent-history-of-cryptography-encryption-cipher-code-fille-wood-code-substitution-cipher.png | deleted=False
+[2026-12-04 23:59:09]   /student-life-555x360.png | deleted=False
+[2026-12-04 23:59:09]   /System Volume Information | deleted=False
+[2026-12-04 23:59:09]   /System Volume Information/IndexerVolumeGuid | deleted=False
+[2026-12-04 23:59:09]   /System Volume Information/WPSettings.dat | deleted=False
+[2026-12-04 23:59:09]   /The Vernam Cipher.pdf | deleted=False
+[2026-12-04 23:59:09]   /vernam-cipher-example-l.jpg | deleted=False
+[2026-12-04 23:59:09]   /$OrphanFiles | deleted=False
+[2026-12-04 23:59:09] Entries checked: 38 | Deleted files found: 0
+[2026-12-04 23:59:09] dog-png-32.jpg: NOT found
+[2026-12-04 23:59:09] Feistel network.pdf: NOT found
+[2026-12-04 23:59:09] hill-cipher-l.jpg: NOT found
+[2026-12-04 23:59:09] Worksheet 2.pdf: NOT found
+[2026-12-04 23:59:10] fls result:
+-/r * 40-128-1:	dog-png-32.jpg
+-/r * 40-128-4:	dog-png-32.jpg:Zone.Identifier
+-/r * 42-128-1:	hill-cipher1-l.jpg
+-/r * 42-128-4:	hill-cipher1-l.jpg:Zone.Identifier
+-/r * 48-128-1:	hill-cipher-l.jpg
+-/r * 48-128-4:	hill-cipher-l.jpg:Zone.Identifier
+-/r * 52-128-4:	mso97B1.tmp
+-/r * 54-128-4:	Feistel network.pdf
+-/r * 55-128-4:	Worksheet 2.pdf
+
+[2026-12-05 00:03:44] STEP 2: List deleted files
+[2026-12-05 00:03:44] Deleted files found: 6
+[2026-12-05 00:03:44]   dog-png-32.jpg | inode 40
+[2026-12-05 00:03:44]   hill-cipher1-l.jpg | inode 42
+[2026-12-05 00:03:44]   hill-cipher-l.jpg | inode 48
+[2026-12-05 00:03:44]   mso97B1.tmp | inode 52
+[2026-12-05 00:03:44]   Feistel network.pdf | inode 54
+[2026-12-05 00:03:44]   Worksheet 2.pdf | inode 55
+[2026-12-05 00:03:44] dog-png-32.jpg: FOUND
+[2026-12-05 00:03:44] Feistel network.pdf: FOUND
+[2026-12-05 00:03:44] hill-cipher-l.jpg: FOUND
+[2026-12-05 00:03:44] Worksheet 2.pdf: FOUND
+[2026-12-05 00:03:52] STEP 3: Metadata recovery with PyTSK3
+[2026-12-05 00:03:52] dog-png-32.jpg | inode 40 | 303218 bytes | EXACT MATCH
+[2026-12-05 00:03:52] hill-cipher1-l.jpg | inode 42 | 79523 bytes | not in manifest
+[2026-12-05 00:03:52] hill-cipher-l.jpg | inode 48 | 68851 bytes | EXACT MATCH
+[2026-12-05 00:03:52] mso97B1.tmp | inode 52 | 148616 bytes | not in manifest
+[2026-12-05 00:03:52] Feistel network.pdf | inode 54 | 56032 bytes | EXACT MATCH
+[2026-12-05 00:03:52] Worksheet 2.pdf | inode 55 | 150686 bytes | EXACT MATCH
+[2026-12-05 00:39:11] STEP 4: File carving with PhotoRec
+[2026-12-05 00:45:31] STEP 5: Compare carved files with the manifest
+[2026-12-05 00:45:31] f0035968.pdf -> EXACT MATCH with AES worksheet.pdf
+[2026-12-05 00:45:31] f0036392.jpg -> no match (damaged, partial or another version)
+[2026-12-05 00:45:31] f0036552.jpg -> EXACT MATCH with vernam-cipher-example-l.jpg
+[2026-12-05 00:45:31] f0036840.pdf -> EXACT MATCH with Caesar Cipher (1).pdf
+[2026-12-05 00:45:31] f0037192.jpg -> EXACT MATCH with dog-png-32.jpg
+[2026-12-05 00:45:31] f0037792.png -> EXACT MATCH with student-life-555x360.png
+[2026-12-05 00:45:31] f0039304.png -> EXACT MATCH with dc0cc0d61133400277c47d039d8d69e1.png
+[2026-12-05 00:45:31] f0039448.png -> EXACT MATCH with png-transparent-history-of-cryptography-encryption-cipher-code-fille-wood-code-substitution-cipher.png
+[2026-12-05 00:45:31] f0039592.jpg -> EXACT MATCH with hill-cipher-l.jpg
+[2026-12-05 00:45:31] f0039728.png -> EXACT MATCH with cat_PNG115401.png
+[2026-12-05 00:45:31] f0040048.jpg -> EXACT MATCH with 439978.jpg
+[2026-12-05 00:45:31] f0041168.jpg -> EXACT MATCH with c839f83ff8ce9281565ace91f8853ea9.jpg
+[2026-12-05 00:45:31] f0041408.pdf -> EXACT MATCH with Feistel network.pdf
+[2026-12-05 00:45:31] f0041632_Decryption.pdf -> EXACT MATCH with The Vernam Cipher.pdf
+[2026-12-05 00:45:31] f0042504.pdf -> EXACT MATCH with Worksheet 2.pdf
+[2026-12-05 00:45:31] f0067584_page_5.pdf -> no match (damaged, partial or another version)
+[2026-12-05 00:45:31] f0068864_page_4.pdf -> no match (damaged, partial or another version)
+[2026-12-05 00:45:31] f0069632_page_3.pdf -> no match (damaged, partial or another version)
+[2026-12-05 00:45:31] f0070160_page_2.pdf -> no match (damaged, partial or another version)
+[2026-12-05 00:45:31] f0070608_page_1.pdf -> no match (damaged, partial or another version)
+[2026-12-05 00:45:36] STEP 5: Compare carved files with the manifest
+[2026-12-05 00:45:36] f0035968.pdf -> EXACT MATCH with AES worksheet.pdf
+[2026-12-05 00:45:36] f0036392.jpg -> no match (damaged, partial or another version)
+[2026-12-05 00:45:36] f0036552.jpg -> EXACT MATCH with vernam-cipher-example-l.jpg
+[2026-12-05 00:45:36] f0036840.pdf -> EXACT MATCH with Caesar Cipher (1).pdf
+[2026-12-05 00:45:36] f0037192.jpg -> EXACT MATCH with dog-png-32.jpg
+[2026-12-05 00:45:36] f0037792.png -> EXACT MATCH with student-life-555x360.png
+[2026-12-05 00:45:36] f0039304.png -> EXACT MATCH with dc0cc0d61133400277c47d039d8d69e1.png
+[2026-12-05 00:45:36] f0039448.png -> EXACT MATCH with png-transparent-history-of-cryptography-encryption-cipher-code-fille-wood-code-substitution-cipher.png
+[2026-12-05 00:45:36] f0039592.jpg -> EXACT MATCH with hill-cipher-l.jpg
+[2026-12-05 00:45:36] f0039728.png -> EXACT MATCH with cat_PNG115401.png
+[2026-12-05 00:45:36] f0040048.jpg -> EXACT MATCH with 439978.jpg
+[2026-12-05 00:45:36] f0041168.jpg -> EXACT MATCH with c839f83ff8ce9281565ace91f8853ea9.jpg
+[2026-12-05 00:45:36] f0041408.pdf -> EXACT MATCH with Feistel network.pdf
+[2026-12-05 00:45:36] f0041632_Decryption.pdf -> EXACT MATCH with The Vernam Cipher.pdf
+[2026-12-05 00:45:36] f0042504.pdf -> EXACT MATCH with Worksheet 2.pdf
+[2026-12-05 00:45:36] f0067584_page_5.pdf -> no match (damaged, partial or another version)
+[2026-12-05 00:45:36] f0068864_page_4.pdf -> no match (damaged, partial or another version)
+[2026-12-05 00:45:36] f0069632_page_3.pdf -> no match (damaged, partial or another version)
+[2026-12-05 00:45:36] f0070160_page_2.pdf -> no match (damaged, partial or another version)
+[2026-12-05 00:45:36] f0070608_page_1.pdf -> no match (damaged, partial or another version)
+[2026-12-05 00:46:14] STEP 5: Compare carved files with the manifest
+[2026-12-05 00:46:14] f0035968.pdf -> EXACT MATCH with AES worksheet.pdf
+[2026-12-05 00:46:14] f0036392.jpg -> no match (damaged, partial or another version)
+[2026-12-05 00:46:14] f0036552.jpg -> EXACT MATCH with vernam-cipher-example-l.jpg
+[2026-12-05 00:46:14] f0036840.pdf -> EXACT MATCH with Caesar Cipher (1).pdf
+[2026-12-05 00:46:14] f0037192.jpg -> EXACT MATCH with dog-png-32.jpg
+[2026-12-05 00:46:14] f0037792.png -> EXACT MATCH with student-life-555x360.png
+[2026-12-05 00:46:14] f0039304.png -> EXACT MATCH with dc0cc0d61133400277c47d039d8d69e1.png
+[2026-12-05 00:46:14] f0039448.png -> EXACT MATCH with png-transparent-history-of-cryptography-encryption-cipher-code-fille-wood-code-substitution-cipher.png
+[2026-12-05 00:46:14] f0039592.jpg -> EXACT MATCH with hill-cipher-l.jpg
+[2026-12-05 00:46:14] f0039728.png -> EXACT MATCH with cat_PNG115401.png
+[2026-12-05 00:46:14] f0040048.jpg -> EXACT MATCH with 439978.jpg
+[2026-12-05 00:46:14] f0041168.jpg -> EXACT MATCH with c839f83ff8ce9281565ace91f8853ea9.jpg
+[2026-12-05 00:46:14] f0041408.pdf -> EXACT MATCH with Feistel network.pdf
+[2026-12-05 00:46:14] f0041632_Decryption.pdf -> EXACT MATCH with The Vernam Cipher.pdf
+[2026-12-05 00:46:14] f0042504.pdf -> EXACT MATCH with Worksheet 2.pdf
+[2026-12-05 00:46:14] f0067584_page_5.pdf -> no match (damaged, partial or another version)
+[2026-12-05 00:46:14] f0068864_page_4.pdf -> no match (damaged, partial or another version)
+[2026-12-05 00:46:14] f0069632_page_3.pdf -> no match (damaged, partial or another version)
+[2026-12-05 00:46:14] f0070160_page_2.pdf -> no match (damaged, partial or another version)
+[2026-12-05 00:46:14] f0070608_page_1.pdf -> no match (damaged, partial or another version)
+[2026-12-05 00:47:47] STEP 5: Compare carved files with the manifest
+[2026-12-05 00:47:47] f0035968.pdf -> EXACT MATCH with AES worksheet.pdf
+[2026-12-05 00:47:47] f0036392.jpg -> no match | 79523 bytes
+[2026-12-05 00:47:47] f0036552.jpg -> EXACT MATCH with vernam-cipher-example-l.jpg
+[2026-12-05 00:47:47] f0036840.pdf -> EXACT MATCH with Caesar Cipher (1).pdf
+[2026-12-05 00:47:47] f0037192.jpg -> EXACT MATCH with dog-png-32.jpg
+[2026-12-05 00:47:47] f0037792.png -> EXACT MATCH with student-life-555x360.png
+[2026-12-05 00:47:47] f0039304.png -> EXACT MATCH with dc0cc0d61133400277c47d039d8d69e1.png
+[2026-12-05 00:47:47] f0039448.png -> EXACT MATCH with png-transparent-history-of-cryptography-encryption-cipher-code-fille-wood-code-substitution-cipher.png
+[2026-12-05 00:47:47] f0039592.jpg -> EXACT MATCH with hill-cipher-l.jpg
+[2026-12-05 00:47:47] f0039728.png -> EXACT MATCH with cat_PNG115401.png
+[2026-12-05 00:47:47] f0040048.jpg -> EXACT MATCH with 439978.jpg
+[2026-12-05 00:47:47] f0041168.jpg -> EXACT MATCH with c839f83ff8ce9281565ace91f8853ea9.jpg
+[2026-12-05 00:47:47] f0041408.pdf -> EXACT MATCH with Feistel network.pdf
+[2026-12-05 00:47:47] f0041632_Decryption.pdf -> EXACT MATCH with The Vernam Cipher.pdf
+[2026-12-05 00:47:47] f0042504.pdf -> EXACT MATCH with Worksheet 2.pdf
+[2026-12-05 00:47:47] f0067584_page_5.pdf -> no match | 653664 bytes
+[2026-12-05 00:47:47] f0068864_page_4.pdf -> no match | 392354 bytes
+[2026-12-05 00:47:47] f0069632_page_3.pdf -> no match | 265053 bytes
+[2026-12-05 00:47:47] f0070160_page_2.pdf -> no match | 223032 bytes
+[2026-12-05 00:47:47] f0070608_page_1.pdf -> no match | 49529 bytes
+[2026-12-05 00:48:06] f0070720.pdf -> no match | 15692431360 bytes
+[2026-12-05 00:48:06] t0037192.jpg -> no match | 6230 bytes
+[2026-12-05 00:48:06] t0040048.jpg -> no match | 8553 bytes
+[2026-12-05 00:48:06] dog-png-32.jpg: carved as f0037192.jpg
+[2026-12-05 00:48:06] Feistel network.pdf: carved as f0041408.pdf
+[2026-12-05 00:48:06] hill-cipher-l.jpg: carved as f0039592.jpg
+[2026-12-05 00:48:06] Worksheet 2.pdf: carved as f0042504.pdf
+[2026-12-05 00:48:43] STEP 5: Compare carved files with the manifest
+[2026-12-05 00:48:43] f0035968.pdf -> EXACT MATCH with AES worksheet.pdf
+[2026-12-05 00:48:43] f0036392.jpg -> no match | 79523 bytes
+[2026-12-05 00:48:43] f0036552.jpg -> EXACT MATCH with vernam-cipher-example-l.jpg
+[2026-12-05 00:48:43] f0036840.pdf -> EXACT MATCH with Caesar Cipher (1).pdf
+[2026-12-05 00:48:43] f0037192.jpg -> EXACT MATCH with dog-png-32.jpg
+[2026-12-05 00:48:43] f0037792.png -> EXACT MATCH with student-life-555x360.png
+[2026-12-05 00:48:43] f0039304.png -> EXACT MATCH with dc0cc0d61133400277c47d039d8d69e1.png
+[2026-12-05 00:48:43] f0039448.png -> EXACT MATCH with png-transparent-history-of-cryptography-encryption-cipher-code-fille-wood-code-substitution-cipher.png
+[2026-12-05 00:48:43] f0039592.jpg -> EXACT MATCH with hill-cipher-l.jpg
+[2026-12-05 00:48:43] f0039728.png -> EXACT MATCH with cat_PNG115401.png
+[2026-12-05 00:48:43] f0040048.jpg -> EXACT MATCH with 439978.jpg
+[2026-12-05 00:48:43] f0041168.jpg -> EXACT MATCH with c839f83ff8ce9281565ace91f8853ea9.jpg
+[2026-12-05 00:48:43] f0041408.pdf -> EXACT MATCH with Feistel network.pdf
+[2026-12-05 00:48:43] f0041632_Decryption.pdf -> EXACT MATCH with The Vernam Cipher.pdf
+[2026-12-05 00:48:43] f0042504.pdf -> EXACT MATCH with Worksheet 2.pdf
+[2026-12-05 00:48:43] f0067584_page_5.pdf -> no match | 653664 bytes
+[2026-12-05 00:48:43] f0068864_page_4.pdf -> no match | 392354 bytes
+[2026-12-05 00:48:43] f0069632_page_3.pdf -> no match | 265053 bytes
+[2026-12-05 00:48:43] f0070160_page_2.pdf -> no match | 223032 bytes
+[2026-12-05 00:48:43] f0070608_page_1.pdf -> no match | 49529 bytes
+[2026-12-05 00:48:58] f0070720.pdf -> no match | 15692431360 bytes
+[2026-12-05 00:48:58] t0037192.jpg -> no match | 6230 bytes
+[2026-12-05 00:48:58] t0040048.jpg -> no match | 8553 bytes
+[2026-12-05 00:48:58] dog-png-32.jpg: carved as f0037192.jpg
+[2026-12-05 00:48:58] Feistel network.pdf: carved as f0041408.pdf
+[2026-12-05 00:48:58] hill-cipher-l.jpg: carved as f0039592.jpg
+[2026-12-05 00:48:58] Worksheet 2.pdf: carved as f0042504.pdf
+[2026-12-05 00:49:03] STEP 5: Compare carved files with the manifest
+[2026-12-05 00:49:03] f0035968.pdf -> EXACT MATCH with AES worksheet.pdf
+[2026-12-05 00:49:03] f0036392.jpg -> no match | 79523 bytes
+[2026-12-05 00:49:03] f0036552.jpg -> EXACT MATCH with vernam-cipher-example-l.jpg
+[2026-12-05 00:49:03] f0036840.pdf -> EXACT MATCH with Caesar Cipher (1).pdf
+[2026-12-05 00:49:03] f0037192.jpg -> EXACT MATCH with dog-png-32.jpg
+[2026-12-05 00:49:03] f0037792.png -> EXACT MATCH with student-life-555x360.png
+[2026-12-05 00:49:03] f0039304.png -> EXACT MATCH with dc0cc0d61133400277c47d039d8d69e1.png
+[2026-12-05 00:49:03] f0039448.png -> EXACT MATCH with png-transparent-history-of-cryptography-encryption-cipher-code-fille-wood-code-substitution-cipher.png
+[2026-12-05 00:49:03] f0039592.jpg -> EXACT MATCH with hill-cipher-l.jpg
+[2026-12-05 00:49:03] f0039728.png -> EXACT MATCH with cat_PNG115401.png
+[2026-12-05 00:49:03] f0040048.jpg -> EXACT MATCH with 439978.jpg
+[2026-12-05 00:49:03] f0041168.jpg -> EXACT MATCH with c839f83ff8ce9281565ace91f8853ea9.jpg
+[2026-12-05 00:49:03] f0041408.pdf -> EXACT MATCH with Feistel network.pdf
+[2026-12-05 00:49:03] f0041632_Decryption.pdf -> EXACT MATCH with The Vernam Cipher.pdf
+[2026-12-05 00:49:03] f0042504.pdf -> EXACT MATCH with Worksheet 2.pdf
+[2026-12-05 00:49:03] f0067584_page_5.pdf -> no match | 653664 bytes
+[2026-12-05 00:49:03] f0068864_page_4.pdf -> no match | 392354 bytes
+[2026-12-05 00:49:03] f0069632_page_3.pdf -> no match | 265053 bytes
+[2026-12-05 00:49:03] f0070160_page_2.pdf -> no match | 223032 bytes
+[2026-12-05 00:49:03] f0070608_page_1.pdf -> no match | 49529 bytes
+[2026-12-05 00:49:19] f0070720.pdf -> no match | 15692431360 bytes
+[2026-12-05 00:49:19] t0037192.jpg -> no match | 6230 bytes
+[2026-12-05 00:49:19] t0040048.jpg -> no match | 8553 bytes
+[2026-12-05 00:49:19] dog-png-32.jpg: carved as f0037192.jpg
+[2026-12-05 00:49:19] Feistel network.pdf: carved as f0041408.pdf
+[2026-12-05 00:49:19] hill-cipher-l.jpg: carved as f0039592.jpg
+[2026-12-05 00:49:19] Worksheet 2.pdf: carved as f0042504.pdf
+[2026-12-05 00:49:36] STEP 5: Compare carved files with the manifest
+[2026-12-05 00:49:36] f0035968.pdf -> EXACT MATCH with AES worksheet.pdf
+[2026-12-05 00:49:36] f0036392.jpg -> no match | 79523 bytes
+[2026-12-05 00:49:36] f0036552.jpg -> EXACT MATCH with vernam-cipher-example-l.jpg
+[2026-12-05 00:49:36] f0036840.pdf -> EXACT MATCH with Caesar Cipher (1).pdf
+[2026-12-05 00:49:36] f0037192.jpg -> EXACT MATCH with dog-png-32.jpg
+[2026-12-05 00:49:36] f0037792.png -> EXACT MATCH with student-life-555x360.png
+[2026-12-05 00:49:36] f0039304.png -> EXACT MATCH with dc0cc0d61133400277c47d039d8d69e1.png
+[2026-12-05 00:49:36] f0039448.png -> EXACT MATCH with png-transparent-history-of-cryptography-encryption-cipher-code-fille-wood-code-substitution-cipher.png
+[2026-12-05 00:49:36] f0039592.jpg -> EXACT MATCH with hill-cipher-l.jpg
+[2026-12-05 00:49:36] f0039728.png -> EXACT MATCH with cat_PNG115401.png
+[2026-12-05 00:49:36] f0040048.jpg -> EXACT MATCH with 439978.jpg
+[2026-12-05 00:49:36] f0041168.jpg -> EXACT MATCH with c839f83ff8ce9281565ace91f8853ea9.jpg
+[2026-12-05 00:49:36] f0041408.pdf -> EXACT MATCH with Feistel network.pdf
+[2026-12-05 00:49:36] f0041632_Decryption.pdf -> EXACT MATCH with The Vernam Cipher.pdf
+[2026-12-05 00:49:36] f0042504.pdf -> EXACT MATCH with Worksheet 2.pdf
+[2026-12-05 00:49:36] f0067584_page_5.pdf -> no match | 653664 bytes
+[2026-12-05 00:49:36] f0068864_page_4.pdf -> no match | 392354 bytes
+[2026-12-05 00:49:36] f0069632_page_3.pdf -> no match | 265053 bytes
+[2026-12-05 00:49:36] f0070160_page_2.pdf -> no match | 223032 bytes
+[2026-12-05 00:49:36] f0070608_page_1.pdf -> no match | 49529 bytes
+[2026-12-05 00:49:52] f0070720.pdf -> no match | 15692431360 bytes
+[2026-12-05 00:49:52] t0037192.jpg -> no match | 6230 bytes
+[2026-12-05 00:49:52] t0040048.jpg -> no match | 8553 bytes
+[2026-12-05 00:49:52] dog-png-32.jpg: carved as f0037192.jpg
+[2026-12-05 00:49:52] Feistel network.pdf: carved as f0041408.pdf
+[2026-12-05 00:49:52] hill-cipher-l.jpg: carved as f0039592.jpg
+[2026-12-05 00:49:52] Worksheet 2.pdf: carved as f0042504.pdf
+[2026-12-05 00:52:47] STEP 6: Results table
+[2026-12-05 00:52:47] 
+               File  Metadata  Carving  Hybrid
+     dog-png-32.jpg      True     True    True
+Feistel network.pdf      True     True    True
+  hill-cipher-l.jpg      True     True    True
+    Worksheet 2.pdf      True     True    True
+[2026-12-05 00:52:50] STEP 6: Results table
+[2026-12-05 00:52:50] 
+               File  Metadata  Carving  Hybrid
+     dog-png-32.jpg      True     True    True
+Feistel network.pdf      True     True    True
+  hill-cipher-l.jpg      True     True    True
+    Worksheet 2.pdf      True     True    True
+[2026-12-05 12:36:06] STEP 7: Build Experiment 2 on the USB
+[2026-12-05 12:36:14] Deleted: AES worksheet.pdf
+[2026-12-05 12:36:14] Deleted: cat_PNG115401.png
+[2026-12-05 12:36:14] Deleted: The Vernam Cipher.pdf
+[2026-12-05 12:36:14] Deleted: dog-png-32.jpg
+[2026-12-05 12:36:14] Deleted: frag_A.png
+[2026-12-05 12:36:15] Done. USB unmounted. Safe to image it now.

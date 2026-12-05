@@ -1,0 +1,6 @@
+venv/
+images/
+recovered/
+__pycache__/
+results/photorec_carved/
+results/python_recovered/
